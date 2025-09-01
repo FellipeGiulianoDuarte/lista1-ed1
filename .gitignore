@@ -1,0 +1,14 @@
+# Arquivos executáveis do Windows
+*.exe
+
+# Arquivos objetos e bibliotecas
+*.o
+*.obj
+*.a
+*.lib
+*.so
+
+# Arquivos temporários do compilador
+*.tmp
+*.temp
+*.log
